@@ -1,0 +1,1212 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+/* /////////////////////////////////////////////////////// Header /////////////////////////////////////////////////// */
+header .inf{
+    background-color: #fff;
+    display: flex;
+    width: 100%;
+    height: 30px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0px 100px;
+}
+header .inf ul{
+    width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    justify-content: space-between;
+    padding: 5px 0px;
+}
+header .inf .about{
+    width: 260px;
+}
+header .inf .icons{
+    width: 415px;
+}
+header .inf ul li{
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+    height: 20px;
+}
+header .inf ul a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.774);
+    line-height: 20px;
+    display: block;
+}
+header .inf ul a i{
+    line-height: 20px;
+    transition: all 0.2s;
+}
+header .inf ul a::after{
+    position: absolute;
+    content:"";
+    left: 0;
+    bottom: 0;
+    width: 2px;
+    height: 0;
+    background-color: orangered;
+    transition: all 1s;
+}
+header .inf ul a:hover::after{
+    height: 100%;
+}
+header .inf ul a::before{
+    position: absolute;
+    content:"";
+    right: 0;
+    top: 0;
+    width: 2px;
+    height: 0;
+    background-color: orangered;
+    transition: all 1s;
+}
+header .inf ul a:hover::before{
+    height: 100%;
+}
+header .inf ul a:hover i{
+    color: orangered;
+    transform: rotateY(180deg);
+}
+header .head {
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    height: 75px;
+    padding: 10px 100px;
+}
+header .head .content {
+    line-height: 45px;
+    text-align: center;
+    width: 520px;
+    height: 55px;
+}
+header .content .list{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;    
+}
+header .content .list li{
+    height: 50px;
+    line-height: 50px;
+    position: relative;
+
+}
+header .content .list a:not(.alink):hover{
+    color: orangered;
+}
+header .content .list a:not(.alink)::after{
+    position: absolute;
+    content:"";
+    left: 0;
+    bottom: 0;
+    width: 2px;
+    height: 0;
+    background-color: orangered;
+    transition: all 0.5s;
+}
+header .content .list a:not(.alink):hover::after{
+    height: 100%;
+}
+header .content .list a:not(.alink) div::after{
+    position: absolute;
+    content:"";
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 2px;
+    background-color: orangered;
+    transition: all 0.5s;
+}
+header .content .list a:not(.alink) div:hover::after{
+    width: 100%;
+}
+header .content .list a:not(.alink)::before{
+    position: absolute;
+    content:"";
+    right: 0;
+    bottom: 0;
+    width: 2px;
+    height: 0;
+    background-color: orangered;
+    transition: all 0.5s;
+}
+header .content .list a:not(.alink):hover::before{
+    height: 100%;
+}
+header .content .list a:not(.alink) div::before{
+    position: absolute;
+    content:"";
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: orangered;
+    transition: all 0.5s;
+}
+header .content .list a:not(.alink) div:hover::before{
+    width: 100%;
+}
+header .content .list a:not(.alink){
+    display: block;
+    color: black;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+header .content .list a:not(.alink) i{
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: -5;
+}
+header .content .list .dropdown {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 52px;
+    left: -70px;
+    width: 280px;
+    height: 190px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px 15px;
+    transition: all 1s;
+    visibility: hidden;
+    opacity: 0;
+    transform: scale(0, 0);
+    box-shadow: 1px 1px 2px #00000070, -1px -1px 2px #00000070;
+}
+header .content .list .pages:hover .dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1, 1);
+}
+header .content .list .dropdown nav{
+    text-align: left;
+}
+header .content .list .dropdown nav ul{
+    list-style-type: none;
+}
+header .content .list .dropdown nav .title{
+    font-size: 14px;
+    color: rgb(98, 98, 98);
+    border-bottom: 1px dotted rgb(98, 98, 98) ;
+    margin-bottom: 10px;
+    height: 30px;
+    width:fit-content;
+    margin: 0;
+}
+header .content .list .dropdown nav li{
+    margin: 10px 0;
+    font-size: 16px;
+    line-height: normal;
+    height: fit-content;
+}
+header .content .list .dropdown nav .alink{
+    display: block;
+    text-decoration: none;
+    color: black;
+    transition: all 0.2s;
+    width: fit-content;
+}
+header .content .list .dropdown .alink:hover{
+    transform: scale(1.1, 1.1);
+    color: orangered;
+}
+header .head .icons {
+    position: relative;
+    line-height: 55px;
+    text-align: center;
+    width: 120px;
+    height: 55px;
+    font-size: 18px;
+}
+header .head .icons .fa-regular {
+    margin: 0px 14px;
+}
+header .head .icons a {
+    color: black;
+}
+header .head .icons div {
+    position: absolute;
+    text-align: center;
+    font-size: 15px;
+    line-height: 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: orangered;
+    color: white;
+    top:1px;
+    left:95px;
+    transition: all 1s;
+}
+header .head .icons .cart:hover div {
+    position: absolute;
+    top:-2px;
+}
+header .head .icons a:hover{
+    color: orangered;
+}
+header .discont{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 40px;
+    background-color: black;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px;
+}
+header .discont p{
+    color: white;
+
+}
+header .discont a {
+    color: orangered;
+    text-decoration: none;
+    display: block;
+    margin-left: 6px;
+    border-bottom: 2px solid orangered;
+    padding-bottom: 2px;
+    height: fit-content;
+    transition: all 0.1s;
+}
+header .discont a:hover{
+    letter-spacing: 2px;
+}
+/* /////////////////////////////////////////////////////// Main /////////////////////////////////////////////////// */
+main{
+    width: 100%;
+    height:90vh;
+    background-image: url(../image/main.png);
+    background-size: cover;
+    padding-top: 200px;
+    padding-left: 170px;
+}
+main .contant{
+    width: 470px;
+    height: 350px;
+    text-align: center;
+    padding: 10px 10px;
+}
+main .contant h3{
+    font-size: 50px;
+    color: orangered;
+    margin-bottom: 10px;
+    font-family: "Dancing Script", cursive;
+}
+main .contant h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+main .contant p{
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: rgb(108, 108, 108);
+    line-height: 24px;
+}
+main .contant button{
+    font-size: 20px;
+    width: 160px;
+    height: 60px;
+    background-color: black;
+    color: white;
+    border: none;
+    transition: all 0.5s;
+}
+main .contant button:hover{
+    background-color: #ff6d120b;
+    color: black;
+    border: 1px solid black;
+}
+/* /////////////////////////////////////////////////////// categories /////////////////////////////////////////////////// */
+.categories{
+    width: 100%;
+    height: 63vh;
+    background-color: #fff;
+    padding: 40px 100px ;
+}
+.categories .content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+.categories .content > div{
+    width: 30.5%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.categories .content > div::after{
+    position: absolute;
+    content:" ";
+    width: 100%;
+    height: 30%;
+    background-image: -webkit-linear-gradient(bottom,black,rgba(255, 255, 255, 0.02));
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+}
+.categories .content img{
+    width: 100%;
+    height: 100%;
+    transition: 1s ;
+}
+.categories .content div:hover img {
+    transform: scale(1.1,1.1);
+}
+.categories .content .name{
+    width: 100%;
+    height: 30%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    text-align: center;
+    padding: 20px ;
+    transform: translateY(45px);
+    transition: 1s;
+}
+.categories .content .name h2{
+    font-size: 25px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom:20px;
+}
+.categories .content .name a{
+    width: fit-content;
+    display: block;
+    margin: auto;
+    border-bottom: 3px solid orangered;
+    padding-bottom: 3px;
+    color: orangered;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.categories .content div:hover .name {
+    transform: translateY(0);
+}
+.categories .content .name a:hover{
+    letter-spacing: 1px;
+}
+/* /////////////////////////////////////////////////////// Trending /////////////////////////////////////////////////// */
+.Trending{
+    position: relative;
+    background-color: #fff;
+    width: 100%;
+    height: 100vh;
+    padding: 75px 0;
+}
+.Trending .title{
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 86%;
+    height: 60px;
+    border-bottom: 1px solid black;
+}
+.Trending .title h2{
+    font-size: 35px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.Trending .title .categ{
+    display: flex;
+    flex-wrap: wrap;
+    width: 24%;
+    justify-content: space-between;
+}
+.Trending .title .categ a{
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+.Trending .title .categ .snacks{
+    border-bottom: 5px solid orangered;
+    color: orangered;
+}
+.Trending .Trending_product{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: auto;
+    width:86%;
+    height: 570px;
+    padding: 50px 0;
+}
+.Trending .Trending_product > div{
+    width:24%;
+    position: relative;
+    perspective: 1000px;
+    text-align: center;
+}
+.Trending .Trending_product > div img{
+    width: 100%;
+    height: 80%;
+}
+.Trending .Trending_product .div1::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/snacks1.jpeg);
+    background-size: cover;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    transform-style: preserve-3d;
+    z-index: 1;
+    transition: 1s;
+}
+.Trending .Trending_product .div1:hover::after{
+    transform: rotateY(0);
+}
+.Trending .Trending_product .div2::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/like2.jpeg);
+    background-size: cover;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    transform-style: preserve-3d;
+    z-index: 1;
+    transition: 1s;
+}
+.Trending .Trending_product .div2:hover::after{
+    transform: rotateY(0);
+}
+.Trending .Trending_product .div3::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/snacks4.jpeg);
+    background-size: cover;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    transform-style: preserve-3d;
+    z-index: 1;
+    transition: 1s;
+}
+.Trending .Trending_product .div3:hover::after{
+    transform: rotateY(0);
+}
+.Trending .Trending_product .div4::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/like3.1.jpeg);
+    background-size: cover;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+    transform-style: preserve-3d;
+    z-index: 1;
+    transition: 1s;
+}
+.Trending .Trending_product .div4:hover::after{
+    transform: rotateY(0);
+}
+.Trending .Trending_product > div .icons{
+    position: absolute;
+    left: 19%;
+    bottom: 23%;
+    display: flex;
+    z-index: 5;
+    transition: 0.6s;
+    visibility: hidden;
+    opacity: 0;
+}
+.Trending .Trending_product > div:hover .icons{
+    visibility: visible;
+    bottom: 25%;
+    opacity: 1;
+}
+.Trending .Trending_product > div .icons a{
+    display: block;
+    background-color: #fff;
+    color: black;
+    font-size: 27px;
+    width: 65px;
+    height: 50px;
+    text-align: center;
+    transition: all 1s;
+    animation-duration: 0.4s;
+}
+.Trending .Trending_product > div .icons a i{
+    line-height: 50px;
+}
+.Trending .Trending_product > div .icons a:hover{
+    animation: color 0.4s forwards ;
+    background-color: orangered;
+    color: #fff;
+}
+ @keyframes color { 
+    0%{
+        color: rgb(255, 255, 255);
+    }
+    10%{
+        color: rgb(0, 0, 0);
+    }
+    20%{
+        color: rgb(255, 255, 255);
+    }
+    30%{
+        color: rgb(49, 49, 49);
+    }
+    40%{
+        color: rgb(255, 255, 255);
+    }
+    50%{
+        color: rgb(100, 100, 100);
+    }
+    60%{
+        color: rgb(255, 255, 255);
+    }
+    70%{
+        color: rgb(123, 123, 123);
+    }
+    80%{
+        color: rgb(255, 255, 255);
+    }
+    90%{
+        color: rgb(151, 151, 151);
+    }
+    96%{
+        color: rgb(255, 255, 255);
+    }
+    97%{
+        color: rgb(202, 202, 202);
+    }
+    98%{
+        color: rgb(255, 255, 255);
+    }
+    99%{
+        color: rgb(236, 236, 236);
+    }
+    100%{
+        color: rgb(255, 255, 255);
+    }
+}
+.Trending .Trending_product > div > a{
+    display: block;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 15px 0;
+    color: black;
+    text-transform: capitalize;
+}
+.Trending .Trending_product > div > p{
+    font-size: 17px;
+    color: rgba(0, 0, 0, 0.726);
+}
+.Trending .Trending_product > div:hover > a{
+    color: orangered;
+}
+.Trending .Trending_product > div:hover > p{
+    color: rgb(0, 0, 0);
+}
+.Trending .Trending_product > div:hover > p del{
+    color: rgba(0, 0, 0, 0.6);
+}
+.Trending > a{
+    display: block;
+    width: fit-content;
+    position: absolute;
+    font-size: 35px;
+    color: rgba(0, 0, 0, 0.664);
+}
+.Trending > a:hover{
+    color: rgb(0, 0, 0);
+}
+.Trending .left{
+    top:50%;
+    left: 70px ;
+}
+.Trending  .right{
+    top:50%;
+    right: 70px ;
+}
+/* /////////////////////////////////////////////////////// Customer /////////////////////////////////////////////////// */
+.customer {
+    width: 100%;
+    height: 53.5vh;
+    background-color: #fbead672;
+}
+.customer .content{
+    width: 100%;
+    height: 100%;
+    box-shadow: -1px 1px 3px rgba(0, 0, 0, 0.6), -1px -1px 3px rgba(0, 0, 0, 0.6);
+    position: relative;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    z-index: 1;
+}
+.customer .content h2{
+    font-size: 30px;
+    margin: 20px ;
+}
+.customer .content > p{
+    font-size: 21px;
+    margin: 20px ;
+    line-height: 35px;
+    color: rgb(97, 97, 97);
+}
+.customer .content .person{
+    display: flex;
+    flex-wrap: wrap;
+    width: fit-content;
+    height: 100px;
+}
+.customer .content .person .image{
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+}
+.customer .content .person .inf{
+    text-align:left;
+    width: fit-content;
+    height: 100px;
+    padding: 15px 10px;
+}
+.customer .content .person .inf p{
+    font-size: 14px;
+    font-weight: 900;
+}
+.customer .content .person .inf .name{
+    margin-bottom: 12px;
+}
+.customer .content .person .inf .job{
+    color: rgb(128, 128, 128);
+}
+.customer .content > a{
+    display: block;
+    width: fit-content;
+    position: absolute;
+    font-size: 35px;
+    color: rgba(0, 0, 0, 0.664);
+}
+.customer .content > a:hover{
+    color: rgb(0, 0, 0);
+}
+.customer .content .left{
+    top:50%;
+    left: 120px ;
+}
+.customer .content .right{
+    top:50%;
+    right: 120px ;
+}
+/* /////////////////////////////////////////////////////// like /////////////////////////////////////////////////// */
+.like{
+    width: 100%;
+    height: 98vh;
+    background-color: #fff;
+    padding: 75px 0;
+    position: relative;
+}
+.like h2{
+    text-align: center;
+    font-size: 35px;
+    text-transform: capitalize;
+    font-weight: 800;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.like .like_product{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin:  auto;
+    width:86%;
+    height: 570px;
+    padding: 50px 0;
+}
+.like .like_product > div{
+    width:24%;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+.like .like_product > div img{
+    width: 100%;
+    height: 80%;
+}
+.like .like_product .div1::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/like1.1.jpeg);
+    background-size: cover;
+    transform: translateY(-75%);
+    opacity: 0;
+    z-index: 1;
+    transition: 1s;
+}
+.like .like_product .div1:hover::after{
+    opacity: 1;
+    transform: translateY(0);
+}
+.like .like_product .div2::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/snacks2.jpeg);
+    background-size: cover;
+    transform: translateY(-75%);
+    opacity: 0;
+    z-index: 1;
+    transition: 1s;
+}
+.like .like_product .div2:hover::after{
+    opacity: 1;
+    transform: translateY(0);
+}
+.like .like_product .div3::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/snacks3b.jpeg);
+    background-size: cover;
+    transform: translateY(-75%);
+    opacity: 0;
+    z-index: 1;
+    transition: 1s;
+}
+.like .like_product .div3:hover::after{
+    opacity: 1;
+    transform: translateY(0);
+}
+.like .like_product .div4::after{
+    position: absolute;
+    content:"";
+    width: 100%;
+    height: 80%;
+    left: 0;
+    top: 0;
+    background-image: url(../image/like4.1.jpeg);
+    background-size: cover;
+    transform: translateY(-75%);
+    opacity: 0;
+    z-index: 1;
+    transition: 1s;
+}
+.like .like_product .div4:hover::after{
+    opacity: 1;
+    transform: translateY(0);
+}
+.like .like_product > div .icons{
+    position: absolute;
+    left: 19%;
+    bottom: 23%;
+    display: flex;
+    z-index: 5;
+    transition: 0.6s;
+    visibility: hidden;
+    opacity: 0;
+}
+.like .like_product > div:hover .icons{
+    visibility: visible;
+    bottom: 25%;
+    opacity: 1;
+}
+.like .like_product > div .icons a{
+    display: block;
+    background-color: #fff;
+    color: black;
+    font-size: 27px;
+    width: 65px;
+    height: 50px;
+    text-align: center;
+    transition: all 1s;
+    animation-duration: 0.4s;
+}
+.like .like_product > div .icons a i{
+    line-height: 50px;
+}
+.like .like_product > div .icons a:hover{
+    animation: colors 0.4s forwards ;
+    background-color: orangered;
+    color: #fff;
+}
+ @keyframes colors { 
+    0%{
+        color: rgb(255, 255, 255);
+    }
+    10%{
+        color: rgb(0, 0, 0);
+    }
+    20%{
+        color: rgb(255, 255, 255);
+    }
+    30%{
+        color: rgb(49, 49, 49);
+    }
+    40%{
+        color: rgb(255, 255, 255);
+    }
+    50%{
+        color: rgb(100, 100, 100);
+    }
+    60%{
+        color: rgb(255, 255, 255);
+    }
+    70%{
+        color: rgb(123, 123, 123);
+    }
+    80%{
+        color: rgb(255, 255, 255);
+    }
+    90%{
+        color: rgb(151, 151, 151);
+    }
+    96%{
+        color: rgb(255, 255, 255);
+    }
+    97%{
+        color: rgb(202, 202, 202);
+    }
+    98%{
+        color: rgb(255, 255, 255);
+    }
+    99%{
+        color: rgb(236, 236, 236);
+    }
+    100%{
+        color: rgb(255, 255, 255);
+    }
+}
+.like .like_product > div > a{
+    display: block;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 15px 0;
+    color: black;
+    text-transform: capitalize;
+}
+.like .like_product > div > p{
+    font-size: 17px;
+    color: rgba(0, 0, 0, 0.726);
+}
+.like .like_product > div:hover > a{
+    color: orangered;
+}
+.like .like_product > div:hover > p{
+    color: rgb(0, 0, 0);
+}
+.like .like_product > div:hover > p del{
+    color: rgba(0, 0, 0, 0.6);
+}
+.like > a{
+    display: block;
+    width: fit-content;
+    position: absolute;
+    font-size: 35px;
+    color: rgba(0, 0, 0, 0.664);
+}
+.like > a:hover{
+    color: rgb(0, 0, 0);
+}
+.like .left{
+    top:50%;
+    left: 70px ;
+}
+.like  .right{
+    top:50%;
+    right: 70px ;
+} 
+/* /////////////////////////////////////////////////////// news /////////////////////////////////////////////////// */
+.news{
+    width: 100%;
+    height: 100vh;
+    background-color: #fbead672;
+}
+.news .shadow{
+    width: 100%;
+    height: 100%;
+    box-shadow: -1px 1px 3px rgba(0, 0, 0, 0.6), -1px -1px 3px rgba(0, 0, 0, 0.6);
+    z-index: 4;
+    position: absolute;
+}
+.news .shadow .title{
+    text-align: center;
+    font-size: 30px;
+    margin: 30px 0;
+    font-size: 35px;
+    text-transform: capitalize;
+    font-weight: 800;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.news .shadow .content{
+    width: 86%;
+    height: 600px;
+    margin: auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.news .shadow .content div{
+    width: 30%;
+    height: 600px;
+    perspective: 850px;
+}
+.news .shadow .content div img{
+    width: 100%;
+    height: 67%;  
+    transition: 0.2s;
+    transform-style: preserve-3d;
+}
+.news .shadow .content div img:hover{
+    transform: translateZ(25px);
+}
+.news .shadow .content div .p1{
+    color: rgba(0, 0, 0, 0.493);
+    font-size: 15px;
+    text-transform: capitalize;
+    margin: 20px 0;
+}
+.news .shadow .content div .a1{
+    display: block;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.news .shadow .content div:hover .a1{
+    color: orangered;
+}
+.news .shadow .content div .p2{
+    color: rgba(0, 0, 0, 0.493);
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+.news .shadow .content div .a2{
+    display: block;
+    width: fit-content;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-transform: capitalize;
+    transition: 0.2s;
+}
+.news .shadow .content div .a2:hover{
+    transform: scale(1.1, 1.1);
+}
+/* /////////////////////////////////////////////////////// delivery /////////////////////////////////////////////////// */
+.delivery{
+    width:100% ;
+    height: 260;
+}
+.delivery .content{
+    height: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+}
+.delivery .content > div{
+    text-align: center;
+
+}
+.delivery .content > div .icon{
+    display: flex;
+    flex-flow:column;
+    align-items: center;
+    font-size: 50px;
+    width: 80px;
+    height:fit-content;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.delivery .content > div .icon i{
+    display: block;
+    color: rgba(125, 131, 147, 0.763);
+    transform: translateY(0px);
+    transition: all 0.2s;
+}
+.delivery .content > div .icon .transition{
+    color: rgb(0, 36, 74);
+    position: absolute;
+    transform: translateY(60px);
+    transition: all 0.2s;
+}
+.delivery .content > div:hover .icon i{
+    transform: translateY(-60px);
+}
+.delivery .content > div:hover .icon .transition{
+    transform: translateY(0px);
+}
+.delivery .content > div h3{
+    margin-top: 10px;
+}
+.delivery .content > div p{
+    font-size: 15px;
+    margin-top: 10px;
+}
+/* /////////////////////////////////////////////////////// footer /////////////////////////////////////////////////// */
+footer{
+    width: 100%;
+    height: 550px;
+    background-color: #171613;
+    padding: 40px 110px;
+}
+footer .div1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    border-bottom: 1px solid #ffffff63;
+    padding-bottom: 15px;
+}
+footer .div1 .div1-1 .p1{
+    color: #fff;
+    font-weight: 900;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+footer .div1 .div1-1 .p2{
+    color: #fff;
+    font-size: 14px;
+}
+footer .div1 .div1-2 input{
+    width: 400px;
+    height: 50px;
+    font-size: 20px;
+    padding: 0 15px;
+    outline: none;
+    margin-right: 5px;
+}
+footer .div1 .div1-2 .btn{
+    width: 150px;
+    height: 50px;
+    background-color: orangered;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    transition: 0.2s;
+}
+footer .div1 .div1-2 .btn:hover{
+    transform: scale(1.1,1.1);
+}
+footer .div1 .div1-3 a { 
+    color: #fbead697;
+    font-size: 25px;
+}
+footer .div1 .div1-3 a i{
+   transition: 0.2s;
+}
+footer .div1 .div1-3 a:hover i { 
+    color: rgb(255, 255, 255);
+    transform: scale(1.1,1.1);
+
+}
+footer .div2{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 350px;
+}
+footer .div2 div {
+    height: 200px;
+}
+footer .div2 div h2{
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+footer .div2 ul{
+    list-style-type: none;
+}
+footer .div2 ul a{
+    display: block;
+    color: #ffffff98;
+    font-size: 14px;
+    line-height: 33px;
+    text-transform: capitalize;
+    text-decoration: none;
+    transition: 0.5s;
+    width: fit-content;
+}
+footer .div2 ul a:hover{
+    text-decoration: underline;
+    transform: scale(1.1,1.1);
+}
+footer .div3{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    height: 80px;
+    border-top: 1px solid #ffffff63;
+    padding-top: 20px;
+}
+footer .div3 p{
+    color: #ffffff97;
+    font-size: 16px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+footer .div3 p i{
+    animation: love 0.5s linear infinite alternate ;
+}
+@keyframes love{
+    0% {
+        color: black;
+        transform: scale(1,1);
+    }
+    100% {
+        color: orangered;
+        transform: scale(1.5,1.5);
+    }
+}
+footer .div3 p a{
+    color: orangered;
+    text-decoration: none;
+    transition: 0.2s;
+}
+footer .div3 p a:hover{
+    letter-spacing: 1px;
+    text-decoration: underline;
+}
